@@ -1,0 +1,16 @@
+[package]
+name = "kivo-cli"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.96"
+description = "Official Kivo command-line interface"
+license = "Apache-2.0"
+repository = "https://github.com/KiTechSoftware/kivo-cli"
+
+[[bin]]
+name = "kivo"
+path = "src/main.rs"
+
+[dependencies]
+kivo = { version = "0.1.0", features = ["full"] }
+serde_json = "1"
